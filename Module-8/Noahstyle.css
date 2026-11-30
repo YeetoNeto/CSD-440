@@ -1,0 +1,11 @@
+table{
+    border-style: groove;
+    border-color: black;
+    text-align: center;
+    padding: 10px;
+}
+td{
+    border-style: groove;
+    border-color: black;
+    padding: 10px;
+}
