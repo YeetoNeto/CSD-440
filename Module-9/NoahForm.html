@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html>
+    <!--
+    Author: Noah McCarthy
+    Course: CSD-440
+    Assignment: Module 9.2
+    Date: December 5, 2026
+    Purpose: Get user input to add into a database table on database baseball_01
+-->
+<head>
+    <title>Add Beyblade</title>
+    <link rel="stylesheet" href="Noahstyle.css">
+</head>
+<body>
+<div class="center">
+<h1>Add a Beyblade</h1>
+
+<form action="NoahForm.php" method="POST">
+
+<label for="beyName">Beyblade Name:</label>
+<input type="text" name="beyName" id="beyName" maxlength="100" required>
+<br><br>
+
+<label for="beyModel">Beyblade Model:</label>
+<input type="text" name="beyModel" id="beyModel" maxlength="10" required>
+<br><br>
+
+<label for="beyRatchet">Beyblade Ratchet:</label>
+<input type="text" name="beyRatchet" id="beyRatchet" maxlength="5" required>
+<br><br>
+
+<label for="beyBit">Beyblade Bit:</label>
+<input type="text" name="beyBit" id="beyBit" maxlength="10" required>
+<br><br>
+
+<label for="beySpin">Beyblade Spin:</label>
+<select name="beySpin" id="beySpin" required>
+    <option value="">Select Spin</option>
+    <option value="RightSpin">RightSpin</option>
+    <option value="LeftSpin">LeftSpin</option>
+</select>
+</select>
+<br><br>
+
+<label for="beyType">Beyblade Type:</label>
+<select name="beyType" id="beyType" required>
+    <option value="">Select Type</option>
+    <option value="Attack">Attack</option>
+    <option value="Defense">Defense</option>
+    <option value="Stamina">Stamina</option>
+    <option value="Balance">Balance</option>
+</select>
+<br><br>
+
+<label for="beyWeight">Beyblade Weight:</label>
+<input type="number" step="0.01" name="beyWeight" id="beyWeight" max="100" required>
+<br><br>
+
+<input type="submit" value="Add Beyblade">
+</form>
+<br><br>
+<a href="NoahIndex.php">Go to home</a></l>
+</div>
+</body>
+</html>
