@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html>
+    <!--
+    Author: Noah McCarthy
+    Course: CSD-440
+    Assignment: Module 10.2
+    Date: December 13, 2026
+    Purpose: Get user input to insert into a JSON
+-->
+<head>
+    <title>Information Form</title>
+    <link rel="stylesheet" href="Noahstyle.css">
+</head>
+<body>
+<div class="center">
+<h1>Enter your information</h1>
+
+<form action="NoahJSON.php" method="POST">
+
+<label for="Name">Enter Your Name: </label>
+<input type="text" name="Name" id="Name" maxlength="100" required>
+<br><br>
+
+<label for="Occupation">Enter your Occupation: </label>
+<input type="text" name="Occupation" id="Occupation" maxlength="100" required>
+<br><br>
+
+<label for="Birthday"> Enter your date of birth: </label>
+<input type="date" name="Birthday" id="Birthday" required>
+<br><br>
+
+<label for="Number">Enter your favorite number: </label>
+<input type="number" name="Number" id="Number" min ="-2,147,483,648" max="2,147,483,647" required>
+<br><br>
+
+<label for="Color">Enter your favorite color: </label>
+<input type="text" name="Color" id="Color" maxlength="100" required>
+<br><br>
+
+<label for="Activity">Select whether you prefer Indoor activities or Outdoor Activities: </label>
+<select name="Activity" id="Activity" required>
+    <option value="">Select Type</option>
+    <option value="Indoor">Indoor</option>
+    <option value="Outdoor">Outdoor</option>
+</select>
+<br><br>
+
+<label>Enter your height: </label>
+<input type="number" name="HeightFeet" id="HeightFeet" min="1" max="8" step="1" placeholder="Feet" required> <input type="number" name="HeightInches" id="HeightInches" min="0" max="11" step="1" placeholder="Inches" required>
+<br><br>
+
+<label for="Weight">Enter your Wieght (lbs): </label>
+<input type="number" step="0.01" name="Weight" id="Weight" min="1" max="800" required>
+<br><br>
+
+<input type="submit" value="Add Information">
+</form>
+<br><br>
+</div>
+</body>
+</html>
